@@ -1,0 +1,60 @@
+body {
+  margin: 0;
+  font-family: "Roboto", sans-serif;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+.main-container {
+  min-height: 100vh;
+  display: flex !important;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;   
+}
+
+.MuiPaper-root {
+  border-radius: 20px !important;
+  padding: 60px !important;   
+  width: 100%;
+  max-width: 550px;           
+  box-shadow: 0 25px 45px rgba(0, 0, 0, 0.25) !important;
+}
+
+.MuiTypography-h5 {
+  font-weight: 600 !important;
+  margin-bottom: 30px !important;
+  font-size: 28px !important;   
+}
+
+.MuiButton-contained {
+  background: linear-gradient(135deg, #667eea, #764ba2) !important;
+  font-weight: 600 !important;
+  padding: 14px !important;   
+  border-radius: 12px !important;
+  text-transform: none !important;
+  font-size: 16px !important;
+  transition: 0.3s ease !important;
+}
+
+.MuiButton-contained:hover {
+  box-shadow: 0 10px 20px rgba(118, 75, 162, 0.4) !important;
+  transform: translateY(-2px);
+}
+
+.MuiOutlinedInput-root.Mui-focused .MuiOutlinedInput-notchedOutline {
+  border-color: #764ba2 !important;
+}
+
+.MuiInputLabel-root.Mui-focused {
+  color: #764ba2 !important;
+}
+
+.MuiLink-root {
+  color: #764ba2 !important;
+  font-weight: 600 !important;
+  text-decoration: none !important;
+}
+
+.MuiLink-root:hover {
+  text-decoration: underline !important;
+}
